@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<!-- Indica al navegador que este documento está escrito en HTML5 -->
+
+<html lang="es">
+<!-- Inicio del documento HTML. lang="es" indica que el idioma principal es español -->
+
+<head>
+    <!-- HEAD: aquí van los datos de configuración de la página, no el contenido visible principal -->
+
+    <meta charset="UTF-8">
+    <!-- Permite mostrar correctamente tildes, eñes y caracteres especiales -->
+
+    <title>Clínica Veterinaria PATITITTAS</title>
+    <!-- Título que aparece en la pestaña del navegador -->
+
+    <link rel="stylesheet" href="prueba1.css">
+    <!-- Conecta este HTML con el archivo CSS externo para darle diseño y estilos -->
+</head>
+
+<body>
+    <!-- BODY: aquí va todo el contenido visible de la página -->
+
+    <header>
+        <!-- HEADER: encabezado principal del sitio web -->
+
+        <img src="INACAP.png" alt="Logo INACAP" class="logo-inacap">
+        <!-- Imagen del logo. src indica el archivo, alt es el texto alternativo y class sirve para darle estilo desde CSS -->
+
+        <h1>Clínica Veterinaria PATITITTAS</h1>
+        <!-- Título principal de la página -->
+
+        <p>Cuidado profesional, mantén a tus mascotas sanas y contentas</p>
+        <!-- Texto descriptivo o eslogan que acompaña al encabezado -->
+    </header>
+
+    <nav>
+        <!-- NAV: menú de navegación principal -->
+
+        <ul>
+            <!-- UL: lista desordenada que agrupa los elementos del menú -->
+
+            <li>Inicio</li>
+            <!-- LI: opción del menú -->
+
+            <li>Servicios</li>
+            <!-- LI: opción del menú -->
+
+            <li>Contacto</li>
+            <!-- LI: opción del menú -->
+
+            <li>Ubicación</li>
+            <!-- LI: opción del menú -->
+        </ul>
+    </nav>
+
+    <section class="clinica">
+        <!-- SECTION: sección sobre la clínica -->
+        <!-- class="clinica" permite aplicar estilos específicos desde CSS -->
+
+        <h2>Nuestra Clínica</h2>
+        <!-- Subtítulo de esta sección -->
+
+        <div class="galeria-mascotas">
+            <!-- DIV contenedor para agrupar las imágenes de las mascotas -->
+
+            <img src="Rojita.jpeg" alt="Perro de la clínica" class="mascota">
+            <!-- Imagen del perro. class="mascota" sirve para darle el mismo estilo a las imágenes -->
+
+            <img src="Gaston.jpeg" alt="Gato de la clínica" class="mascota">
+            <!-- Imagen del gato -->
+        </div>
+
+        <p class="descripcion">
+            <!-- Párrafo descriptivo de la clínica -->
+            <!-- class="descripcion" permite darle un estilo propio -->
+            En Veterinaria PATITITTAS brindamos atención de calidad para perros, gatos y otras mascotas.
+        </p>
+    </section>
+
+    <section class="servicios">
+    <!-- SECTION: sección de servicios principales -->
+    <!-- class="servicios" la diferencia visualmente del resto -->
+
+    <h2>Nuestros Servicios</h2>
+    <!-- Título de la sección -->
+
+    <div class="servicios-grid">
+        <!-- Contenedor general de todas las tarjetas de servicios -->
+        <!-- "grid" normalmente se usa para ordenar tarjetas en filas y columnas -->
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box verde">🩺</div>
+            <!-- Cuadro del ícono del servicio -->
+            <!-- "verde" seguramente aplica un color específico desde CSS -->
+
+            <h3>Cirugías Generales</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Procedimientos quirúrgicos y esterilizaciones con equipos modernos.</p>
+            <!-- Descripción breve del servicio -->
+        </div>
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box naranjo">🦴</div>
+            <!-- Ícono con otra clase de color -->
+
+            <h3>Traumatología</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Cirugías traumatológicas especializadas para fracturas y lesiones.</p>
+            <!-- Descripción del servicio -->
+        </div>
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box verde">🩻</div>
+            <!-- Ícono del servicio -->
+
+            <h3>Radiografía Digital</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Diagnóstico por imagen de alta resolución en tiempo real.</p>
+            <!-- Descripción del servicio -->
+        </div>
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box naranjo">❤️</div>
+            <!-- Ícono del servicio -->
+
+            <h3>Ecografías</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Ultrasonido para diagnóstico de órganos internos.</p>
+            <!-- Descripción del servicio -->
+        </div>
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box verde">💉</div>
+            <!-- Ícono del servicio -->
+
+            <h3>Vacunas</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Plan de vacunación y desparasitación según la edad de tu mascota.</p>
+            <!-- Descripción del servicio -->
+        </div>
+
+        <div class="servicio-card">
+            <!-- Tarjeta individual de servicio -->
+
+            <div class="icono-box naranjo">🧪</div>
+            <!-- Ícono del servicio -->
+
+            <h3>Laboratorio</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Hemogramas, perfiles bioquímicos y análisis hematológicos.</p>
+            <!-- Descripción del servicio -->
+        </div>
+    </div>
+</section>
+
+    <section class="especializados">
+    <!-- SECTION: sección de servicios especializados -->
+
+    <h2>Servicios Especializados</h2>
+    <!-- Título de la sección -->
+
+    <div class="especializados-box">
+        <!-- Contenedor que agrupa las tarjetas especializadas -->
+
+        <div class="especial-card">
+            <!-- Tarjeta individual -->
+
+            <span class="especial-icono">⚕</span>
+            <!-- Ícono del servicio especializado -->
+
+            <h3>Atención Profesional</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Contamos con equipamiento moderno y profesionales con más de 30 años de experiencia.</p>
+            <!-- Descripción -->
+        </div>
+
+        <div class="especial-card">
+            <!-- Tarjeta individual -->
+
+            <span class="especial-icono">🚑</span>
+            <!-- Ícono del servicio especializado -->
+
+            <h3>Urgencias 24/7</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Respuesta rápida para situaciones de emergencia, con atención segura y oportuna.</p>
+            <!-- Descripción -->
+        </div>
+
+        <div class="especial-card">
+            <!-- Tarjeta individual -->
+
+            <span class="especial-icono">🧪</span>
+            <!-- Ícono del servicio especializado -->
+
+            <h3>Laboratorio Clínico</h3>
+            <!-- Nombre del servicio -->
+
+            <p>Exámenes y análisis para apoyar diagnósticos precisos y tratamientos eficaces.</p>
+            <!-- Descripción -->
+        </div>
+    </div>
+</section>
+
+<section class="contacto">
+    <!-- SECTION: sección de contacto -->
+
+    <h2>Contacto</h2>
+    <!-- Título de la sección -->
+
+    <div class="contacto-box">
+        <!-- Contenedor de las tarjetas de contacto -->
+
+        <div class="contacto-card">
+            <!-- Tarjeta de contacto: teléfono -->
+
+            <span class="contacto-icono">📞</span>
+            <!-- Ícono visual del teléfono -->
+
+            <h3>Teléfono</h3>
+            <!-- Tipo de contacto -->
+
+            <p>322497632</p>
+            <!-- Dato de contacto -->
+        </div>
+
+        <div class="contacto-card">
+            <!-- Tarjeta de contacto: correo -->
+
+            <span class="contacto-icono">✉</span>
+            <!-- Ícono visual del correo -->
+
+            <h3>Email</h3>
+            <!-- Tipo de contacto -->
+
+            <p>clinica.patititasayuda@gmail.cl</p>
+            <!-- Dato de contacto -->
+        </div>
+    </div>
+</section>
+
+    <section class="ubicacion">
+    <!-- SECTION: sección de ubicación de la clínica -->
+
+    <h2>Ubicación</h2>
+    <!-- Título de la sección -->
+
+    <div class="direccion-box">
+        <!-- Caja destacada que muestra la dirección -->
+
+        <span class="direccion-icono">📍</span>
+        <!-- Ícono de ubicación -->
+
+        <span class="direccion-texto">Buenos Aires 796, Valparaíso</span>
+        <!-- Texto de la dirección -->
+    </div>
+
+    <div class="mapa-box">
+        <!-- Contenedor del mapa incrustado -->
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d209.0171044912362!2d-71.61905167252544!3d-33.04926116218407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9689e0d1bda4c1f9%3A0x393d34a7532b72c5!2sCl%C3%ADnica%20Veterinaria%20Pichos!5e0!3m2!1ses-419!2scl!4v1775692866869!5m2!1ses-419!2scl"
+            width="1100"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <!-- IFRAME: inserta un mapa de Google Maps dentro de la página -->
+        <!-- width y height definen tamaño -->
+        <!-- style="border:0;" quita el borde -->
+        <!-- loading="lazy" hace que cargue de forma diferida para mejorar rendimiento -->
+    </div>
+
+    <div class="horarios-box">
+        <!-- Contenedor de los horarios -->
+
+        <div class="horario-card">
+            <!-- Tarjeta de horario -->
+
+            <span class="horario-icono">🕒</span>
+            <!-- Ícono de horario -->
+
+            <div>
+                <!-- Contenedor interno del texto del horario -->
+
+                <h3>Lunes a Viernes</h3>
+                <!-- Días de atención -->
+
+                <p>09:30 - 14:00</p>
+                <!-- Hora de atención -->
+            </div>
+        </div>
+
+        <div class="horario-card">
+            <!-- Tarjeta de horario -->
+
+            <span class="horario-icono">🕒</span>
+            <!-- Ícono de horario -->
+
+            <div>
+                <!-- Contenedor interno del texto del horario -->
+
+                <h3>Sábado</h3>
+                <!-- Día de atención -->
+
+                <p>09:30 - 14:00</p>
+                <!-- Hora de atención -->
+            </div>
+        </div>
+    </div>
+</section>
